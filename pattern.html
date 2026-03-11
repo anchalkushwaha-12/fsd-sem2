@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>star pattern</title>
+</head>
+<body>
+    <h3 id="demo"></h3>
+    <script>
+        /*let n=5;
+        let output=" ";
+        for(let i=0;i<n;i++){
+            for(let j=0;j<n;j++){
+            output  +=" *";
+        }
+            output += " <br>";}
+         document.getElementById("demo").innerHTML = output;
+         */
+         /*let n=5;
+        let output=" ";
+        for(let i=0;i<n;i++){
+            for(let j=0;j<i;j++){
+            output  +=" *";
+        }
+            output += " <br>";}
+         document.getElementById("demo").innerHTML = output;
+         */
+        /*let n=5;
+        let output=" ";
+        for(let i=0;i<n;i++){
+            for(let j=n;j>i;j--){
+            output  +=" *";
+        }
+            output += " <br>";}
+         document.getElementById("demo").innerHTML = output;
+         */
+        /* let n = 5; 
+        let output = "";
+
+        for (let i = 1; i <= n; i++) {
+            for (let j = 0; j < n - i; j++) {
+                output += "&nbsp;&nbsp;";
+            }
+            
+            for (let k = 0; k < (2 * i - 1); k++) {
+                output += "*";
+            }
+            output += "<br>"; 
+        }
+
+        document.getElementById("demo").innerHTML = output;
+        */
+       let n = 4re; 
+        let output = " ";
+        let alphabet= "ABCDE";
+
+        for (let i = 0; i < n; i++) {
+            for (let j = 0; j < n - i-1; j++) {
+                output += "&nbsp;&nbsp;";
+            }
+            
+            for (let k = 0; k < (2 * i +1); k++) {
+                output += alphabet[i]+" ";
+            }
+            output += "<br>"; 
+        }
+
+        document.getElementById("demo").innerHTML = output;
+    </script>
+    </script>
+</body>
+</html>
+
+        
+        
+        
+        
+    </script>
+</body>
+</html>
