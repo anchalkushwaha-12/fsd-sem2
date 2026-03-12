@@ -40,3 +40,6 @@ button:hover{
     margin-top:15px;
     text-align:left;
 }
+div button{
+    text-align: center;
+}

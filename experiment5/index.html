@@ -1,29 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>employee salary managment</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee Salary Management System</title>
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-   
-    <div type="container">
-      <h2>Employee Salary Managment</h2>
-      <input type="text"  id="name" placeholder="Employee name">
-      <br> <br>
-      <input type="text "  id="empid" placeholder="Employee id">
-      <br> <br>
-      <input type="number"  id="salary" placeholder="Employee salary">
-      
-      <br> <br>
-      <input type="text"  id="dept" placeholder="Employee Department">
-     
-      <br> <br>
-    
-        <button onclick="addEmployee()">Add Employee</button>
-        <br>
-        <script></script>
-    </div>
+
+<div class="container">
+
+<h2>Employee Salary Management System</h2>
+
+<input type="text" id="name" placeholder="Employee Name">
+<input type="text" id="id" placeholder="Employee ID">
+<input type="number" id="salary" placeholder="Salary">
+<input type="text" id="dept" placeholder="Department">
+
+<button onclick="addEmployee()">Add Employee</button>
+
+<div class="buttons">
+<button onclick="displayAll()">Display All</button>
+<button onclick="salaryAbove()">Salary > 50000</button>
+<button onclick="totalSalary()">Total Salary</button>
+<button onclick="averageSalary()">Average Salary</button>
+<button onclick="countDept()">Count by Department</button>
+</div>
+
+<div id="output"></div>
+
+</div>
+
+ <script src="mert.jsx"></script>
+       
 </body>
 </html>
