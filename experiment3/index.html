@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile-First Tailwind Example</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Navigation -->
+  <nav class="flex justify-between items-center p-4 bg-blue-600 text-white">
+    <h1 class="text-lg font-bold">FitLife</h1>
+    <ul class="hidden sm:flex space-x-6">
+      <li><a href="#" class="hover:text-yellow-300">Home</a></li>
+      <li><a href="#" class="hover:text-yellow-300">Programs</a></li>
+      <li><a href="#" class="hover:text-yellow-300">Trainers</a></li>
+      <li><a href="#" class="hover:text-yellow-300">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="text-center p-6 bg-gradient-to-r from-blue-500 to-cyan-500 text-white">
+    <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">Transform Your Body & Mind</h2>
+    <p class="text-sm sm:text-base md:text-lg mb-6">Join FitLife today and achieve your fitness goals with expert trainers.</p>
+    <button class="bg-yellow-400 text-black px-6 py-2 rounded-lg font-semibold hover:bg-yellow-500">Join Now</button>
+  </section>
+
+  <!-- Programs Section -->
+  <section class="p-6">
+    <h3 class="text-xl sm:text-2xl font-bold text-center mb-6">Our Programs</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="bg-white shadow-md rounded-lg p-4 text-center">
+        <h4 class="text-lg font-bold text-blue-600 mb-2">Weight Training</h4>
+        <p class="text-gray-600">Build strength and muscle with guided weight training programs.</p>
+      </div>
+      <div class="bg-white shadow-md rounded-lg p-4 text-center">
+        <h4 class="text-lg font-bold text-green-600 mb-2">Yoga Classes</h4>
+        <p class="text-gray-600">Improve flexibility and mental wellness through yoga sessions.</p>
+      </div>
+      <div class="bg-white shadow-md rounded-lg p-4 text-center">
+        <h4 class="text-lg font-bold text-red-600 mb-2">Diet Plans</h4>
+        <p class="text-gray-600">Personalized diet plans to complement your fitness routine.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center p-4 bg-blue-600 text-white mt-6">
+    <p>© 2025 FitLife. All Rights Reserved</p>
+    <p>Contact: info@fitlife.com</p>
+    <p>Anchal Kushwaha</p>
+    <p>253201000191</p>
+  </footer>
+
+</body>
+</html>

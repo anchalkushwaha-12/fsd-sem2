@@ -44,3 +44,11 @@ button:hover{
 div button{
     text-align: center;
 }
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background: #eee;
+    padding: 10px;
+}
