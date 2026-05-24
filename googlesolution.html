@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SwasthAI</title>
+  <link rel="stylesheet" href="stylegoogle.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🩺 SwasthAI</h1>
+  <p>Enter or speak your symptoms</p>
+
+  <input type="text" id="symptom" placeholder="e.g. fever, cough">
+  
+  <div class="btns">
+    <button onclick="checkAI()">Check with AI</button>
+    <button onclick="startVoice()">🎤 Speak</button>
+    <button onclick="findHospitals()">🏥 Nearby Hospitals</button>
+    <button onclick="alert('Emergency services called!')">🚨 SOS</button>
+
+  </div>
+
+
+  <div id="result"></div>
+</div>
+
+<script src="scriptgoogle.js"></script>
+</body>
+</html>

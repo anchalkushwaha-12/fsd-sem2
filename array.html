@@ -8,10 +8,39 @@
 <body>
     <script>
         let marks=[97,99,89,96,97];
+        let sum=0;
+        for(let val of marks){
+            sum+=val;
+        }
+        console.log(sum);
         console.log(marks);
         console.log(marks.length);
+        console.log("avg",sum/marks.length);
+        marks[0]=66;
+        console.log(marks);
+
         let heroes=["alok","aniket","deepak","ankur","sachin"];
         console.log(heroes);
+        let items =[258,888,555,345,987];
+        let idx=0;
+        let i=0;
+        for(let val of items){
+            console.log(`value at index ${idx}=${val}`);
+            let offer=val/10;
+            items[i]=items[i]-offer;
+            console.log(`value after offer =${items[i]}`);
+            idx++;
+            i++;
+        }
+        let fooditems=["patato","apple","litchi","tamato"];
+        fooditems.push("chips","burger");
+
+       let deleteditems=fooditems.pop();
+        console.log(fooditems);
+        console.log("deleted",deleteditems);
+        
+
+
         </script>
 </body>
 </html>

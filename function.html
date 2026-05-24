@@ -1,0 +1,48 @@
+<script>
+    function myFunction(){
+        console.log("welcome to apna collage");
+        console.log("we are learning JS");
+
+    }
+    myFunction();
+    function sum(x,y){
+        s=(x+y);
+        console.log("before return");
+        return s;
+         
+    }
+    let val=sum( 4,6);
+    console.log(val);
+    /// arrow function
+    const arrowsum=(a,b)=>{
+        console.log(a+b);
+    }
+    const arrowMul=(a,b)=>{
+        console.log(a*b);
+    }
+    const printHello=()=>{
+        console.log("hello");
+
+    }
+    printHello();
+    function countVowels(str){
+        for(const char of str){
+
+        
+        console.log(char);
+        }
+    }
+    countVowels("apnacollege");
+
+    function countVowelss(str){
+        let count=0;
+        for(const char of str){
+            if(char=="a"|| char=="e"|| char=="i"|| char=="o"|| char=="u"){
+                count++
+            }
+
+        }
+     return count;
+    }
+    
+</script>
